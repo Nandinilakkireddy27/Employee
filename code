@@ -1,0 +1,51 @@
+package basics;
+
+public class Employee {
+	 int employeeId;
+	 String employeeName;
+	 double salary;
+
+	 public double calculation_of_annual_salary() {
+		 double annual_salary = 12 * salary;
+		 return annual_salary;
+	 }
+	 public void display_details_of_employee() {
+		 System.out.println("Employee Id : "+ employeeId + "   Employee Name : "+ employeeName + "   Employee Salary : "+ calculation_of_annual_salary());	 
+}
+	public static void main(String[] args) {
+	Employee emp1=new Employee();
+	emp1.employeeId=401;
+	emp1.employeeName="Nandini";
+	emp1.salary=25000;
+	
+	Employee emp2=new Employee();
+	emp2.employeeId=402;
+	emp2.employeeName="Archana";
+	emp2.salary=23000;
+	
+	Employee emp3=new Employee();
+	emp3.employeeId=403;
+	emp3.employeeName="Bhavani";
+	emp3.salary=20000;
+	
+	Employee emp4=new Employee();
+	emp4.employeeId=404;
+	emp4.employeeName="Shruthi";
+	emp4.salary=18000;
+	
+	Employee emp5=new Employee();
+	emp5.employeeId=405;
+	emp5.employeeName="Mamatha";
+	emp5.salary=16000;
+	
+	emp1.display_details_of_employee();
+	emp2.display_details_of_employee();
+	emp3.display_details_of_employee();
+	emp4.display_details_of_employee();
+	emp5.display_details_of_employee();
+	
+	
+
+	}
+
+}
